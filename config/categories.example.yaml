@@ -1,0 +1,15 @@
+categories:
+  learning:
+    label: Learning
+    morning_weight: 3
+    description: Videos for skill-building, frameworks, and long-term learning.
+
+  ideas:
+    label: Ideas
+    morning_weight: 2
+    description: Videos likely to produce project ideas, writing prompts, or experiments.
+
+  review:
+    label: Review
+    morning_weight: 1
+    description: Videos to revisit when building a plancard from prior notes.

@@ -1,0 +1,14 @@
+# Copy this file to config/playlists.yaml for local use.
+# Use custom playlist IDs only. Do not use Watch Later.
+# For the first live metadata phase, playlists should be public so the app can read metadata with a YouTube Data API key.
+
+playlists:
+  - id: PL_CUSTOM_MORNING_LEARNING
+    name: Morning Learning
+    category: learning
+    enabled: true
+
+  - id: PL_CUSTOM_IDEA_CAPTURE
+    name: Idea Capture
+    category: ideas
+    enabled: true

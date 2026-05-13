@@ -1,0 +1,83 @@
+{
+  "items": [
+    {
+      "id": "playlist-item-001",
+      "playlist_title": "Morning Learning Fixture",
+      "snippet": {
+        "publishedAt": "2026-05-01T08:00:00Z",
+        "channelId": "UC_CUSTOM_PLAYLIST_OWNER",
+        "title": "Building a Better Morning Learning System",
+        "description": "Fixture metadata only. Transcript text is intentionally absent.",
+        "thumbnails": {
+          "medium": {
+            "url": "https://example.test/thumbs/morning-learning.jpg"
+          }
+        },
+        "channelTitle": "John Learning Playlists",
+        "playlistId": "PL_CUSTOM_MORNING_LEARNING",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VID_MORNING_001"
+        }
+      },
+      "contentDetails": {
+        "videoId": "VID_MORNING_001",
+        "videoPublishedAt": "2026-04-20T12:00:00Z"
+      }
+    },
+    {
+      "id": "playlist-item-002",
+      "playlist_title": "Morning Learning Fixture",
+      "snippet": {
+        "publishedAt": "2026-05-02T08:30:00Z",
+        "channelId": "UC_CUSTOM_PLAYLIST_OWNER",
+        "title": "From Notes to Actionable Project Ideas",
+        "description": "Fixture metadata only. Transcript text is intentionally absent.",
+        "thumbnails": {
+          "medium": {
+            "url": "https://example.test/thumbs/notes-to-ideas.jpg"
+          }
+        },
+        "channelTitle": "John Learning Playlists",
+        "playlistId": "PL_CUSTOM_MORNING_LEARNING",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VID_IDEA_002"
+        }
+      },
+      "contentDetails": {
+        "videoId": "VID_IDEA_002",
+        "videoPublishedAt": "2026-04-22T15:45:00Z"
+      }
+    },
+    {
+      "id": "playlist-item-003",
+      "playlist_title": "Idea Capture Fixture",
+      "transcript_status": "NO_TRANSCRIPT",
+      "snippet": {
+        "publishedAt": "2026-05-03T09:00:00Z",
+        "channelId": "UC_CUSTOM_PLAYLIST_OWNER",
+        "title": "Reviewing Ideas Without a Transcript",
+        "description": "Fixture metadata only. This item simulates a confirmed missing transcript.",
+        "thumbnails": {
+          "medium": {
+            "url": "https://example.test/thumbs/no-transcript.jpg"
+          }
+        },
+        "channelTitle": "John Learning Playlists",
+        "playlistId": "PL_CUSTOM_IDEA_CAPTURE",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VID_NO_TRANSCRIPT_003"
+        }
+      },
+      "contentDetails": {
+        "videoId": "VID_NO_TRANSCRIPT_003",
+        "videoPublishedAt": "2026-04-25T09:15:00Z"
+      }
+    }
+  ]
+}
